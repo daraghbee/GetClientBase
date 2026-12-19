@@ -100,7 +100,7 @@ nav {
 .hero .lead { margin: 22px auto 32px; }
 .cta-note { margin-top: 14px; font-size: 14px; color: var(--muted); }
 .phones { margin: 64px auto 0; display: flex; justify-content: center; align-items: flex-end; gap: 28px; max-width: 900px; padding: 0 24px; }
-.phone { aspect-ratio: 640 / 1319; filter: drop-shadow(0 28px 34px var(--phone-shadow)); }
+.phone { aspect-ratio: 640 / 1314;filter: drop-shadow(0 28px 34px var(--phone-shadow)); }
 .phone img { width: 100%; height: auto; }
 .phones .phone { flex: 1 1 0; max-width: 290px; min-width: 0; }
 .phones .phone.side { transform: translateY(56px); max-width: 256px; }
@@ -251,22 +251,13 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--green); outlin
     </div>
     <div class="phones">
         <div class="phone side">
-            <picture>
-                <source srcset="img/today-dark.webp" media="(prefers-color-scheme: dark)">
-                <img src="img/today-light.webp" width="640" height="1319" alt="The Today screen listing the day's jobs with paid and unpaid markers">
-            </picture>
+            <img src="img/schedule.webp" width="640" height="1314" alt="A day on the Schedule: five window cleaning jobs in order, with the day's hours, total and weather">
         </div>
         <div class="phone">
-            <picture>
-                <source srcset="img/home-dark.webp" media="(prefers-color-scheme: dark)">
-                <img src="img/home-light.webp" width="640" height="1319" alt="The Home screen showing the next route on a map and this month's income">
-            </picture>
+            <img src="img/home.webp" width="640" height="1314" alt="The Home screen with the next route on a map and this month's income and expenses as charts">
         </div>
         <div class="phone side">
-            <picture>
-                <source srcset="img/bookings-dark.webp" media="(prefers-color-scheme: dark)">
-                <img src="img/bookings-light.webp" width="640" height="1319" alt="The Bookings calendar with booked days highlighted">
-            </picture>
+            <img src="img/route.webp" width="640" height="1314" alt="A day's route on the map, with five numbered stops and the drive time">
         </div>
     </div>
     <div class="hero-fade"></div>
@@ -290,21 +281,19 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--green); outlin
 <section class="feature">
     <div class="wrap feature-in">
         <div class="feature-text">
-            <p class="eyebrow">Today</p>
+            <p class="eyebrow">Schedule</p>
             <h2>Open the app. See the day.</h2>
-            <p>Every job for today in order, with the time, the price and whether it has been paid. Swipe a row to mark it done or paid and move on to the next house.</p>
+            <p>Every job for the day in order, with the time, the price and how often it comes round. Swipe a job to mark it paid or unpaid, and tap the week strip to jump to another day.</p>
             <ul>
-                <li>Paid and unpaid shown on every job</li>
-                <li>The day's total at the top of the screen</li>
-                <li>Weather for the area you are working in, with warnings</li>
+                <li>The day's hours and total above the jobs</li>
+                <li>Weather for the hours you are working, with warnings</li>
+                <li>A month view shaded by how busy each day is</li>
+                <li>When to leave home for the first job, with traffic taken into account</li>
             </ul>
         </div>
         <div class="feature-shot">
             <div class="phone">
-                <picture>
-                    <source srcset="img/today-dark.webp" media="(prefers-color-scheme: dark)">
-                    <img loading="lazy" src="img/today-light.webp" width="640" height="1319" alt="Today's jobs, each marked paid or unpaid">
-                </picture>
+                <img loading="lazy" src="img/schedule.webp" width="640" height="1314" alt="A day's jobs on the Schedule, each with its time, price and how often it repeats">
             </div>
         </div>
     </div>
@@ -313,22 +302,20 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--green); outlin
 <section class="feature">
     <div class="wrap feature-in">
         <div class="feature-text">
-            <p class="eyebrow">Bookings</p>
+            <p class="eyebrow">Bookings and routes</p>
             <h2>Book it once. It keeps coming round.</h2>
-            <p>Set a job to repeat every two weeks, every four, or whatever suits the client. The calendar fills itself in, and each day's jobs line up as a route on the map.</p>
+            <p>Set a job to repeat every two weeks, every four, or whatever suits the client. Book a whole day of clients at once, and ClientBase puts them in the order with the shortest drive.</p>
             <ul>
                 <li>Repeating jobs that book themselves</li>
                 <li>A route map for every working day</li>
-                <li>Warnings before you double-book</li>
-                <li>Optional sync with your iPhone calendar</li>
+                <li>A Job Inbox for work that still needs a day</li>
+                <li>Warnings before you double-book, with the next free time</li>
+                <li>Drive time and arrival time for every job</li>
             </ul>
         </div>
         <div class="feature-shot">
             <div class="phone">
-                <picture>
-                    <source srcset="img/bookings-dark.webp" media="(prefers-color-scheme: dark)">
-                    <img loading="lazy" src="img/bookings-light.webp" width="640" height="1319" alt="Bookings calendar with a route map link and the day's jobs">
-                </picture>
+                <img loading="lazy" src="img/route.webp" width="640" height="1314" alt="The route map for a day of jobs, numbered in the order they will be done">
             </div>
         </div>
     </div>
@@ -338,21 +325,18 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--green); outlin
     <div class="wrap feature-in">
         <div class="feature-text">
             <p class="eyebrow">Clients</p>
-            <h2>Everyone you work for, on one map.</h2>
-            <p>Addresses, phone numbers, gate codes, notes and the full history of every visit. Tag clients by area and filter the list in one tap.</p>
+            <h2>Everyone you work for, in one place.</h2>
+            <p>Addresses, phone numbers, notes, tags and every visit you have made. Where Apple Maps has Look Around, the client page shows the house from the street, so you know it when you pull up.</p>
             <ul>
                 <li>Call, text or WhatsApp straight from the client</li>
-                <li>Saved message templates for reminders and confirmations</li>
-                <li>See who you have not visited in a while</li>
+                <li>A confirmation message that fills in the date of the job</li>
+                <li>Every client on one map, and who you have not visited in a while</li>
                 <li>Each client keeps their own price for each service</li>
             </ul>
         </div>
         <div class="feature-shot">
             <div class="phone">
-                <picture>
-                    <source srcset="img/clients-dark.webp" media="(prefers-color-scheme: dark)">
-                    <img loading="lazy" src="img/clients-light.webp" width="640" height="1319" alt="Client list with area tags and a map of all clients">
-                </picture>
+                <img loading="lazy" src="img/client.webp" width="640" height="1314" alt="A client page with buttons to book, message, call and get directions, and a street photo of the house">
             </div>
         </div>
     </div>
@@ -361,45 +345,20 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--green); outlin
 <section class="feature">
     <div class="wrap feature-in">
         <div class="feature-text">
-            <p class="eyebrow">Income and invoices</p>
+            <p class="eyebrow">Income, invoices and expenses</p>
             <h2>Know who has paid, and who has not.</h2>
-            <p>Every finished job lands in Income. Anything not paid sits in its own Unpaid list until it is, so nothing slips through. Turn unpaid jobs into a PDF invoice and send it from your phone.</p>
+            <p>Every finished job lands in Income. Anything not paid sits in its own Unpaid list until it is, so nothing slips through. Turn unpaid jobs into a PDF invoice and send it from your phone, and log fuel, kit and materials as you go.</p>
             <ul>
                 <li>One list of everything still owed</li>
-                <li>Invoices built from the jobs you have already done</li>
-                <li>Income by month and by category, with charts</li>
-            </ul>
-        </div>
-        <div class="feature-shot">
-            <div class="phone">
-                <picture>
-                    <source srcset="img/income-dark.webp" media="(prefers-color-scheme: dark)">
-                    <img loading="lazy" src="img/income-light.webp" width="640" height="1319" alt="Income list showing payments by client and date">
-                </picture>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="feature">
-    <div class="wrap feature-in">
-        <div class="feature-text">
-            <p class="eyebrow">Expenses</p>
-            <h2>Fuel, kit and materials, logged as you go.</h2>
-            <p>Add an expense in a few seconds and scan the receipt with the camera. At the end of the year, export the whole ledger for your accountant.</p>
-            <ul>
+                <li>Invoices built from the jobs you have done, in four designs</li>
+                <li>Revenue, expenses and profit by day, week, month and year</li>
                 <li>Receipt scans kept with each expense</li>
-                <li>Your own categories</li>
-                <li>Ledger export as PDF or CSV, by month or year</li>
-                <li>Mileage tracking</li>
+                <li>Ledger export as PDF or CSV, by month or year, for your accountant</li>
             </ul>
         </div>
         <div class="feature-shot">
             <div class="phone">
-                <picture>
-                    <source srcset="img/expenses-dark.webp" media="(prefers-color-scheme: dark)">
-                    <img loading="lazy" src="img/expenses-light.webp" width="640" height="1319" alt="Expenses list grouped by date with categories">
-                </picture>
+                <img loading="lazy" src="img/stats.webp" width="640" height="1314" alt="Income Stats with the year's revenue and expenses and a bar chart of income by month">
             </div>
         </div>
     </div>
@@ -414,16 +373,32 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--green); outlin
         </div>
         <div class="grid">
             <div class="tile">
-                <h3>Your data stays on your device</h3>
-                <p>No account and no sign-up. Your client list is stored on your iPhone or iPad, not on our servers.</p>
+                <h3>Your data stays yours</h3>
+                <p>No account and no sign-up. Everything is kept on your iPhone or iPad, and in your own iCloud if you turn on sync. Never on our servers.</p>
+            </div>
+            <div class="tile">
+                <h3>iPhone and iPad in step</h3>
+                <p>Turn on Sync with iCloud and a job booked on one shows up on the other.</p>
             </div>
             <div class="tile">
                 <h3>Automatic backups</h3>
                 <p>ClientBase saves a backup every 3 days. Pick a folder in iCloud Drive and a copy goes there too.</p>
             </div>
             <div class="tile">
+                <h3>Receipts read for you</h3>
+                <p>Photograph a receipt, or share one from Mail or Files. On an iPhone with Apple Intelligence, the total, date and category are filled in for you.</p>
+            </div>
+            <div class="tile">
                 <h3>Widgets and Live Activities</h3>
-                <p>Your next job and the week ahead on the Home Screen and Lock Screen.</p>
+                <p>The next route on a map, the day as a timeline and your income on the Home Screen. The job you are on, on the Lock Screen.</p>
+            </div>
+            <div class="tile">
+                <h3>Tomorrow, the night before</h3>
+                <p>An evening notification with tomorrow's weather, when to leave and what the day is worth.</p>
+            </div>
+            <div class="tile">
+                <h3>CarPlay</h3>
+                <p>Today's jobs on your car's screen, with the address and notes for each.</p>
             </div>
             <div class="tile">
                 <h3>Job reports</h3>
@@ -436,6 +411,14 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--green); outlin
             <div class="tile">
                 <h3>Digital business card</h3>
                 <p>Show or share your details with a new client on the spot.</p>
+            </div>
+            <div class="tile">
+                <h3>Siri and Shortcuts</h3>
+                <p>Start a new booking or add an expense without opening the app.</p>
+            </div>
+            <div class="tile">
+                <h3>Your year in review</h3>
+                <p>At the end of the year, look back at the jobs you did, your busiest month and your top client.</p>
             </div>
         </div>
     </div>
@@ -494,15 +477,15 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--green); outlin
         </details>
         <details>
             <summary>Does it work on iPad?</summary>
-            <p>Yes. ClientBase runs on iPhone and iPad, and one subscription covers both.</p>
+            <p>Yes. ClientBase runs on iPhone and iPad, and one subscription covers both. Turn on Sync with iCloud to keep the two up to date with each other.</p>
         </details>
         <details>
             <summary>Where is my data kept?</summary>
-            <p>On your device. There is no ClientBase account and we do not hold a copy of your client list. Read the <a href="https://daraghbee.github.io/ClientBase-PrivacyPolicy/">privacy policy</a> for the detail.</p>
+            <p>On your device, and in your own iCloud account if you turn on sync. There is no ClientBase account and we do not hold a copy of your client list. Read the <a href="https://daraghbee.github.io/ClientBase-PrivacyPolicy/">privacy policy</a> for the detail.</p>
         </details>
         <details>
             <summary>What happens if I lose or replace my phone?</summary>
-            <p>Choose a backup folder in iCloud Drive and ClientBase copies each automatic backup there. On the new phone, open the backup file and your clients, jobs, invoices and receipts are restored.</p>
+            <p>With Sync with iCloud turned on, install ClientBase on the new phone and it offers to bring your data down from iCloud. You can also choose a backup folder in iCloud Drive, and ClientBase copies each automatic backup there. On the new phone, open the backup file and your clients, jobs, invoices and receipts are restored.</p>
         </details>
         <details>
             <summary>Do I need a signal to use it?</summary>
